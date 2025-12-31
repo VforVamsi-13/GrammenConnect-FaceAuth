@@ -50,7 +50,7 @@ app.post('/login-face', async (req, res) => {
     const { embedding } = req.body;
     const ip = req.ip;
 
-    // Simple rate limit: 5 attempts per IP per 5 minutes
+    // Simple rate limit: 10 attempts per IP per 5 minutes
     const now = Date.now();
     const attempts = loginAttempts.get(ip) || [];
     const recentAttempts = attempts.filter(time => now - time < 5 * 60 * 1000);

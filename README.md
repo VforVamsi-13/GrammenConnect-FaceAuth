@@ -1,3 +1,6 @@
+# Face Authentication backend for GrameenConnect. 
+[Project by Team SyntaxSquad, SquareHack Hackathon in IITD by Tale of Human Kind, Ashoka: Innovators for the Public]
+
 # Supabase Setup
 
 To use this application, you need to set up a Supabase project and create a `users` table.
@@ -14,9 +17,12 @@ create table users (
   created_at timestamp with time zone default now()
 );
 
--- Optional: Enable Row Level Security (RLS)
--- For this demo, we'll keep it simple, but in production, you should secure this.
 ```
+
+> Optional :
+Enable Row Level Security (RLS)
+For this demo, we'll keep it simple, but in production, you should secure this.
+
 
 ## 2. Environment Variables
 
@@ -32,3 +38,5 @@ And in the `frontend/` directory (if needed for direct Supabase calls, but we'll
 ```env
 VITE_API_URL=http://localhost:5000
 ```
+
+The frontend here is just a sample, The actual frontend is in [GrameenConnect](https://github.com/VforVamsi-13/GrammenConnect)
